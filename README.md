@@ -3,6 +3,7 @@ A curated list of awesome AI tools
 
 - [Awesome AI Tools](https://github.com/tankvn/awesome-ai-tools/blob/main/README.md#awesome-ai-tools)
   - [Productivity Tools](https://github.com/tankvn/awesome-ai-tools/blob/main/README.md#productivity-tools)
+- [ToolArks](https://toolarks.com) - Smart, Secure & Private Online Tools. All processing happens 100% locally in your browser.
     - [Personal Assistant](https://github.com/tankvn/awesome-ai-tools/blob/main/README.md#personal-assistant)
     - [Research Assistant](https://github.com/tankvn/awesome-ai-tools/blob/main/README.md#research-assistant)
     - [Spreadsheets](https://github.com/tankvn/awesome-ai-tools/blob/main/README.md#spreadsheets)
@@ -78,6 +79,7 @@ A curated list of awesome AI tools
 
 
 ## Productivity Tools
+- [ToolArks](https://toolarks.com) - Smart, Secure & Private Online Tools. All processing happens 100% locally in your browser.
 
 ### Personal Assistant
 - [Undetectable ChatGPT Chrome Extension](https://chromewebstore.google.com) - Invisible ChatGPT integration for seamless, discreet browsing.. [Free]
@@ -1069,6 +1071,7 @@ A curated list of awesome AI tools
 - [Promptify Editor](https://promptify.pro) - Auto-prompts for creative ideas.. [Free]
 - [ChatX](https://chatx.ai) - Revolutionize AI interactions with a versatile prompt marketplace.. [Free]
 - [Productivity Vibes](https://productivityvibes.softr.app) - Boost productivity with 100s of ChatGPT prompts for home and work.. [Free]
+- [ToolArks](https://toolarks.com) - Smart, Secure & Private Online Tools. All processing happens 100% locally in your browser.
 - [BetterPrompt](https://better.avatarprompt.net) - Streamline AI prompt creation, enhance user productivity.. [Freemium]
 - [AI Prompt Randomizer](https://promptrandomizer.tdbr.de) - Unleash creativity with customizable, randomized prompt generation.. [Free]
 - [Prompt Storm](https://promptstorm.app) - Enhance AI capabilities with expertly crafted prompts for diverse tasks.. [Free]
